@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annex General — La interpretació filosòfica del fenomen religiós</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+  :root { --sidebar-bg: #1E1B18; } /* Bronze fosc */
+  /* Correcció de seguretat: el text sempre es veu */
+  .reveal { opacity: 1 !important; transform: translateY(0) !important; }
+</style>
+
+<link rel="stylesheet" href="estil.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progress"></div>
+
+<!-- HEADER FIXE & NAV TOGGLE -->
+<header id="mainHeader">
+  <button class="nav-toggle" id="navToggle" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="chapter-title">Annex — La filosofia de la Religió </div>
+  <div style="width: 44px;"></div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <a href="index.html" style="font-family: 'Crimson Pro', serif; font-size: 0.75rem; color: var(--gold-light); text-decoration: none; text-transform: uppercase; letter-spacing: 0.15em; display: inline-block; margin-bottom: 0.5rem; opacity: 0.7; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">← Índex General</a>
+    <div class="sidebar-title">Annex<br>Filosofia de la Religió</div>
+  </div>
+  <nav>
+    <a href="#cover" class="lvl1">Portada</a>
+    <a href="#intro" class="lvl1">Introducció</a>
+
+    <a href="#sA1" class="lvl1">A.1 Orígens de la crítica</a>
+    <a href="#sA11" class="lvl2">A.1.1 Presocràtics i desmitologització</a>
+    <a href="#sA12" class="lvl2">A.1.2 Sòcrates i la pietat cívica</a>
+    <a href="#sA13" class="lvl2">A.1.3 Mirades no occidentals</a>
+
+    <a href="#sA2" class="lvl1">A.2 Raó i transcendència</a>
+    <a href="#sA21" class="lvl2">A.2.1 Plató i el món intel·ligible</a>
+    <a href="#sA22" class="lvl2">A.2.2 Aristòtil i el Motor Immòbil</a>
+    <a href="#sA23" class="lvl2">A.2.3 Agustí: la fe que cerca entendre</a>
+    <a href="#sA24" class="lvl2">A.2.4 Confluència: Averrois i Maimònides</a>
+    <a href="#sA25" class="lvl2">A.2.5 Tomàs d'Aquino i l'escolàstica</a>
+
+    <a href="#sA3" class="lvl1">A.3 La ruptura moderna</a>
+    <a href="#sA31" class="lvl2">A.3.1 Spinoza: Deus sive Natura</a>
+    <a href="#sA32" class="lvl2">A.3.2 Crítica bíblica i llibertat</a>
+    <a href="#sA33" class="lvl2">A.3.3 Hume i l'escepticisme empirista</a>
+    <a href="#sA34" class="lvl2">A.3.4 Kant i els límits de la raó</a>
+
+    <a href="#sA4" class="lvl1">A.4 L'escola de la sospita</a>
+    <a href="#sA41" class="lvl2">A.4.1 Feuerbach i la projecció humana</a>
+    <a href="#sA42" class="lvl2">A.4.2 Marx: alienació i condicions materials</a>
+    <a href="#sA43" class="lvl2">A.4.3 Nietzsche i la mort de Déu</a>
+
+    <a href="#sA5" class="lvl1">A.5 Filosofia contemporània</a>
+    <a href="#sA51" class="lvl2">A.5.1 El repte existencial</a>
+    <a href="#sA52" class="lvl2">A.5.2 Llenguatge i hermenèutica</a>
+    <a href="#sA53" class="lvl2">A.5.3 Secularització: Charles Taylor</a>
+    <a href="#sA54" class="lvl2">A.5.4 Societat postsecular: Habermas</a>
+
+    <a href="#sA6" class="lvl1">A.6 Síntesi conclusiva</a>
+    <a href="#sA61" class="lvl2">A.6.1 Els límits de la racionalitat</a>
+    <a href="#sA62" class="lvl2">A.6.2 Crítica i desig de transcendència</a>
+    <a href="#sA63" class="lvl2">A.6.3 La persistència de la pregunta</a>
+
+    <a href="#sA7" class="lvl1">A.7 Metodologia</a>
+    <a href="#sA71" class="lvl2">A.7.1 La filosofia com a eina d'anàlisi</a>
+    <a href="#sA72" class="lvl2">A.7.2 Diferències amb teologia i ciència</a>
+
+    <a href="#sA8" class="lvl1">A.8 Bibliografia</a>
+  </nav>
+</aside>
+
+<!-- COVER -->
+<div class="cover" id="cover">
+  <div class="cover-menorah">Φ</div>
+  <div class="cover-ornament">Història de les Religions</div>
+  <div class="cover-rule"></div>
+  <div class="cover-hebrew">ΓΝΩΘΙ ΣΕΑΥΤΟΝ</div>
+  <h1 class="cover-chapter">La visió filosòfica</h1>
+  <div class="cover-subtitle">La interpretació filosòfica del fenomen religiós</div>
+  <div class="cover-tesi">
+    <strong>Tesi:</strong> La filosofia no s'oposa a la religió com una instància exterior i destructiva, sinó com la seva pròpia consciència crítica: des de la desmitologització grega fins a la reflexió postsecular contemporània, la raó filosòfica no ha deixat mai d'interrogar el sagrat per delimitar els confins del coneixement humà, denunciar l'alienació dogmàtica i desxifrar la persistent set de sentit i transcendència que habita la condició humana.
+  </div>
+  <div class="cover-scroll">
+    <span>Llegir</span>
+    <div class="cover-scroll-line"></div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="content">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     INTRODUCCIÓ
+══════════════════════════════════════════════════════════════════════ -->
+<section id="intro" class="section-start reveal">
+  <h1 class="chapter-title"><span class="ch-num">Introducció</span>La raó davant del misteri</h1>
+
+  <p class="drop-cap">Al llarg dels capítols precedents, aquesta obra ha recorregut els camins històrics a través dels quals les diferents cultures humanes han donat cos, paraula i ritu a la seva relació amb allò sagrat. Hem vist néixer panteons sota el cel de Mesopotàmia, temples a la vora del Nil, aliances morals al desert de Judea i camins d'alliberament espiritual als marges del Ganges i del riu Groc. Tanmateix, paral·lelament a l'esclat del mite i a la cristal·lització dels dogmes, la humanitat va engendrar una segona forma de mirar: una interrogació disciplinada, lliure i metòdica que no partia de l'acceptació reverent de la revelació rebuda, sinó de l'exigència de comprensió i d'escrutini lògic. Aquesta mirada és la filosofia.</p>
+
+  <p>La filosofia de la religió no pretén substituir l'experiència de la fe ni anul·lar la recerca històrica o antropològica; la seva tasca és d'un altre ordre. Es pregunta pel sentit i la validesa dels conceptes que sustenten les creences: Què s'entén exactament quan es diu «Déu»? Quina relació hi ha entre la raó i l'anomenada veritat revelada? És la moral una conseqüència dels manaments celestials o posseeix una autonomia universal que la divinitat no fa sinó confirmar? Fins a quin punt les representacions del sagrat són un reflex sublimat de les pors, les aspiracions i les estructures de dominació materials de la societat que les crea?</p>
+
+  <p>Aquest annex final té per missió oferir una síntesi ordenada i profunda dels grans moments d'aquest diàleg tens i fecund entre filosofia i religió. Lluny de presentar una successió lineal d'atacs i apologies, el recorregut que segueix mostra com la crítica filosòfica ha obligat constantment les tradicions religioses a depurar-se dels seus elements més arbitraris i supersticiosos, alhora que la transcendència i el problema del mal han impedit que la filosofia caigui en la ingenuïtat d'una racionalitat arrogant i autosuficient.</p>
+
+  <div class="tesi">
+    <p>La interpretació filosòfica del fet religiós no clou el debat sobre el sagrat, sinó que l'eleva: converteix la creença ingènua en pensament reflexiu i demostra que la pregunta pel sentit últim de l'existència és una dimensió indestriable de la condició humana.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.1 ORÍGENS DE LA CRÍTICA I LA REFLEXIÓ FILOSÒFICA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA1" class="section-start reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.1</span>Els orígens de la crítica i la reflexió filosòfica sobre els déus</h1>
+  <p class="section-lead">La ruptura del pensament arcaic: de la desmitologització presocràtica al repte moral de Sòcrates i les respostes d'Orient.</p>
+
+  <!-- Contingut de la secció A.1 -->
+</section>
+
+<!-- Subapartat A.1.1 -->
+<section id="sA11" class="reveal">
+  <h2>A.1.1. Els presocràtics i la desmitologització: Xenòfanes i la crítica a l'antropomorfisme dels déus</h2>
+  <!-- Contingut A.1.1 -->
+</section>
+
+<!-- Subapartat A.1.2 -->
+<section id="sA12" class="reveal">
+  <h2>A.1.2. Mite, ciutat i pietat: el judici a Sòcrates com a paradigma de la tensió entre filosofia i religió cívica</h2>
+  <!-- Contingut A.1.2 -->
+</section>
+
+<!-- Subapartat A.1.3 -->
+<section id="sA13" class="reveal">
+  <h2>A.1.3. Mirades no occidentals: el materialisme de l'escola Cārvāka a l'Índia i la visió humanista xinesa</h2>
+  <!-- Contingut A.1.3 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.2 RAÓ, TRANSCENDÈNCIA I REVELACIÓ
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA2" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.2</span>Raó, transcendència i revelació: de l'antiguitat clàssica a l'escolàstica medieval</h1>
+  <p class="section-lead">La construcció dels grans models metafísics de la divinitat i la trobada entre filosofia grega i teologies monoteistes.</p>
+
+  <!-- Contingut A.2 -->
+</section>
+
+<section id="sA21" class="reveal">
+  <h2>A.2.1. Plató: el Demiürg, la Idea de Bé i el món intel·ligible com a fonament de la transcendència</h2>
+  <!-- Contingut A.2.1 -->
+</section>
+
+<section id="sA22" class="reveal">
+  <h2>A.2.2. Aristòtil: el Primer Motor Immòbil i la conceptualització de Déu com a pensament pur</h2>
+  <!-- Contingut A.2.2 -->
+</section>
+
+<section id="sA23" class="reveal">
+  <h2>A.2.3. Agustí d'Hipona: la interioritat, la il·luminació divina i la fe que busca entendre</h2>
+  <!-- Contingut A.2.3 -->
+</section>
+
+<section id="sA24" class="reveal">
+  <h2>A.2.4. La confluència medieval: Averrois (Ibn Rushd), Maimònides i el debat de la doble veritat</h2>
+  <!-- Contingut A.2.4 -->
+</section>
+
+<section id="sA25" class="reveal">
+  <h2>A.2.5. Tomàs d'Aquino: la gran síntesi tomista, les Cinc Vies i els límits de la teologia natural</h2>
+  <!-- Contingut A.2.5 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.3 LA RUPTURA DE LA MODERNITAT
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA3" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.3</span>La ruptura de la modernitat: racionalisme, empirisme i Il·lustració</h1>
+  <p class="section-lead">L'emancipació de la raó, el naixement de la crítica bíblica i els límits epistemològics del coneixement sobre Déu.</p>
+
+  <!-- Contingut A.3 -->
+</section>
+
+<section id="sA31" class="reveal">
+  <h2>A.3.1. Baruch Spinoza: Deus sive Natura, la dissolució de la transcendència i la crítica a la superstició</h2>
+  <!-- Contingut A.3.1 -->
+</section>
+
+<section id="sA32" class="reveal">
+  <h2>A.3.2. Spinoza i els fonaments de la crítica històrica i textual de les Escriptures</h2>
+  <!-- Contingut A.3.2 -->
+</section>
+
+<section id="sA33" class="reveal">
+  <h2>A.3.3. David Hume: l'escepticisme empirista, la impossibilitat dels miracles i la base psicològica de la creença</h2>
+  <!-- Contingut A.3.3 -->
+</section>
+
+<section id="sA34" class="reveal">
+  <h2>A.3.4. Immanuel Kant: el col·lapse de les proves teòriques i la religió dins els límits de la raó pràctica</h2>
+  <!-- Contingut A.3.4 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.4 L'ESCOLA DE LA SOSPITA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA4" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.4</span>L'escola de la sospita: la religió com a construcció humana i alienació</h1>
+  <p class="section-lead">La gran inflexió del segle XIX: de la teologia com a antropologia invertida a la genealogia de la moral.</p>
+
+  <!-- Contingut A.4 -->
+</section>
+
+<section id="sA41" class="reveal">
+  <h2>A.4.1. Ludwig Feuerbach: la teoria de la projecció i l'alienació de l'essència humana en la divinitat</h2>
+  <!-- Contingut A.4.1 -->
+</section>
+
+<section id="sA42" class="reveal">
+  <h2>A.4.2. Karl Marx: la religió com a producte social, opi del poble i legitimació ideològica</h2>
+  <!-- Contingut A.4.2 -->
+</section>
+
+<section id="sA43" class="reveal">
+  <h2>A.4.3. Friedrich Nietzsche: la genealogia de la moral, la mort de Déu i el repte del nihilisme</h2>
+  <!-- Contingut A.4.3 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.5 FILOSOFIA CONTEMPORÀNIA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA5" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.5</span>La filosofia contemporània davant el fet religiós: existència, llenguatge i postsecularitat</h1>
+  <p class="section-lead">Les respostes del pensament dels segles XX i XXI un cop superades les velles certeses metafísiques.</p>
+
+  <!-- Contingut A.5 -->
+</section>
+
+<section id="sA51" class="reveal">
+  <h2>A.5.1. El repte existencial: de Søren Kierkegaard i el «salt de la fe» a l'angoixa de l'absència</h2>
+  <!-- Contingut A.5.1 -->
+</section>
+
+<section id="sA52" class="reveal">
+  <h2>A.5.2. Filosofia del llenguatge i hermenèutica: Ludwig Wittgenstein i Paul Ricœur</h2>
+  <!-- Contingut A.5.2 -->
+</section>
+
+<section id="sA53" class="reveal">
+  <h2>A.5.3. El debat sobre la secularització: Charles Taylor (A Secular Age)</h2>
+  <!-- Contingut A.5.3 -->
+</section>
+
+<section id="sA54" class="reveal">
+  <h2>A.5.4. Raó i religió en l'esfera pública: Jürgen Habermas i la societat postsecular</h2>
+  <!-- Contingut A.5.4 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.6 SÍNTESI CONCLUSIVA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA6" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.6</span>Síntesi conclusiva: què diu la filosofia sobre la necessitat humana de creure?</h1>
+  <p class="section-lead">Balanç final de l'annex sobre la tensió irresolta entre raó crítica i l'experiència del sentit.</p>
+
+  <!-- Contingut A.6 -->
+</section>
+
+<section id="sA61" class="reveal">
+  <h2>A.6.1. La religió com a resposta als límits estructurals de la racionalitat humana</h2>
+  <!-- Contingut A.6.1 -->
+</section>
+
+<section id="sA62" class="reveal">
+  <h2>A.6.2. La doble cara de la filosofia davant la religió: eina crítica i intèrpret del sentit</h2>
+  <!-- Contingut A.6.2 -->
+</section>
+
+<section id="sA63" class="reveal">
+  <h2>A.6.3. Balanç final: la persistència de la pregunta religiosa com a constant antropològica</h2>
+  <!-- Contingut A.6.3 -->
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.7 METODOLOGIA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA7" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.7</span>Metodologia per a una anàlisi filosòfica de la religió</h1>
+  <p class="section-lead">Criteris epistemològics, diferenciació disciplinar i neutralitat crítica.</p>
+
+  <section id="sA71">
+    <h2>A.7.1. La filosofia com a eina d'anàlisi conceptual i crítica de supòsits</h2>
+    <!-- Contingut A.7.1 -->
+  </section>
+
+  <section id="sA72">
+    <h2>A.7.2. Fronteres metodològiques: filosofia, teologia confessional i ciències socials</h2>
+    <!-- Contingut A.7.2 -->
+  </section>
+</section>
+
+<hr class="rule">
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     A.8 BIBLIOGRAFIA
+══════════════════════════════════════════════════════════════════════ -->
+<section id="sA8" class="reveal">
+  <h1 class="chapter-title"><span class="ch-num">A.8</span>Bibliografia filosòfica de referència</h1>
+  <p class="section-lead">Obres clàssiques, tractats fonamentals i literatura acadèmica en filosofia de la religió.</p>
+
+  <div class="bib-section">
+    <!-- Entrades bibliogràfiques amb format .bib-entry -->
+  </div>
+
+  <div class="rule-ornament">✦ ✦ ✦</div>
+</section>
+
+</main>
+
+<a href="#cover" class="back-top" id="backTop" aria-label="Tornar al principi" title="Tornar al principi">↑</a>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
